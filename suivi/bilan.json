@@ -1,9 +1,9 @@
 {
- "semaines_jugees": 47,
- "semaines_en_direct": 7,
- "erreur_recente": 4.98,
- "erreur_persistance_recente": 5.0,
- "erreur_directe": 5.18,
- "erreur_persistance_directe": 5.43,
+ "semaines_jugees": 48,
+ "semaines_en_direct": 8,
+ "erreur_recente": 4.34,
+ "erreur_persistance_recente": 4.29,
+ "erreur_directe": 4.96,
+ "erreur_persistance_directe": 5.14,
  "derive": false
 }
