@@ -10,25 +10,25 @@
   },
   {
    "nom": "Stations dans la photo",
-   "valeur": 9841,
+   "valeur": 9843,
    "attendu": "au moins 9 000",
    "statut": "ok"
   },
   {
    "nom": "Stations avec un prix du gazole récent (%)",
-   "valeur": 84.8,
+   "valeur": 87.0,
    "attendu": "au moins 65 %",
    "statut": "ok"
   },
   {
    "nom": "Prix médian du gazole (€/L)",
-   "valeur": 1.933,
+   "valeur": 1.92,
    "attendu": "entre 1,00 et 3,50 €",
    "statut": "ok"
   },
   {
    "nom": "Variation du prix médian depuis la photo précédente (%)",
-   "valeur": -0.82,
+   "valeur": -1.49,
    "attendu": "moins de 5 % en valeur absolue",
    "statut": "ok"
   },
